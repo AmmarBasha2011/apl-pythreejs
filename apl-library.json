@@ -1,0 +1,20 @@
+{
+  "name": "pythreejs",
+  "package": "pythreejs",
+  "version": "1.0.0",
+  "title": "مكتبة pythreejs — رسوم ثلاثية الأبعاد في دفاتر جوبيتر للغة APL",
+  "description": "رسوم ثلاثية الأبعاد في دفاتر جوبيتر. كلمات عربية للغة APL تلف حزمة pythreejs.",
+  "entry": "pythreejs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pythreejs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pythreejs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pythreejs"
+}
